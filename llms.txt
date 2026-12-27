@@ -1,0 +1,21 @@
+# Wadq
+
+> Wadq (وَدْق) is a free, ad-free, offline-first Quran reader for iPhone, iPad and Android, launching soon. Read, quietly.
+
+## Pages
+
+- [Home](https://mhqurashi-apps.github.io/wadq/): The app, in one page.
+- [Privacy Policy](https://mhqurashi-apps.github.io/wadq/privacy.html): What stays on your device, and what optional Quran ID sync sends.
+- [Support](https://mhqurashi-apps.github.io/wadq/support.html): Help with backups, Khatmah reminders, sync, bookmarks and reading.
+- [Terms of Use](https://mhqurashi-apps.github.io/wadq/terms.html): The terms for using Wadq.
+
+## The app
+
+- Name: Wadq (وَدْق)
+- Tagline: Read, quietly.
+- Platforms: iPhone, iPad and Android — coming soon to the App Store and Google Play
+- Price: Free. No ads, no in-app purchases, no tracking, no account required.
+- Quran text: KFGQPC Madinah Mushaf, Hafs ‘an ‘Āṣim, V30, bundled unmodified and offline; surah names and juz starts from Tanzil Quran metadata (CC BY 3.0).
+- Optional sync: Quran ID via Quran Foundation, off by default; syncs bookmarks only, after sign-in and when you tap Sync now.
+- Support: mhqurashi.apps+support@gmail.com
+- Last updated: 27 December 2026

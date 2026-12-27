@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Use — Wadq</title>
+<meta name="description" content="Terms of use for Wadq, a free Quran reader for iPhone, iPad and Android: personal use, data and backups, credits and third-party services, acceptable use and liability.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F5F2EA">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F1110">
+<link rel="canonical" href="https://mhqurashi-apps.github.io/wadq/terms.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wadq">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Terms of Use — Wadq">
+<meta property="og:description" content="Terms of use for Wadq, a free Quran reader for iPhone, iPad and Android: personal use, data and backups, credits and third-party services, acceptable use and liability.">
+<meta property="og:url" content="https://mhqurashi-apps.github.io/wadq/terms.html">
+<meta property="og:image" content="https://mhqurashi-apps.github.io/wadq/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wadq — Read, quietly. Arabic calligraphy of Wadq with gentle rain on warm paper.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Terms of Use — Wadq">
+<meta name="twitter:description" content="Terms of use for Wadq, a free Quran reader for iPhone, iPad and Android: personal use, data and backups, credits and third-party services, acceptable use and liability.">
+<meta name="twitter:image" content="https://mhqurashi-apps.github.io/wadq/assets/img/og-image.png">
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<style>
+@font-face{font-family:"Instrument Serif";src:url("assets/fonts/InstrumentSerif-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("assets/fonts/InstrumentSans.ttf") format("truetype");font-weight:400 700;font-style:normal;font-display:swap}
+
+:root{
+  color-scheme:light;
+  --paper:#F5F2EA;
+  --ink:#191C1A;
+  --muted:#5C625D;
+  --accent:#1D5C4B;
+  --line:#E4DED2;
+  --pine:#143A31;
+  --pine-ink:#F7F3E9;
+  --pine-muted:#B7C8BF;
+  --pine-accent:#A8D6C1;
+  --brass:#A9814A;
+  --thread:#8FC2AB;
+  --focus:#1D5C4B;
+  --serif:"Instrument Serif","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:"Instrument Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --ease:cubic-bezier(.23,1,.32,1);
+  --pad:clamp(20px,5vw,48px);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    color-scheme:dark;
+    --paper:#0F1110;
+    --ink:#F1EEE6;
+    --muted:#A8ACA4;
+    --accent:#8FC2AB;
+    --line:#262C28;
+    --focus:#A8D6C1;
+    --brass:#C7A268;
+  }
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.68;font-weight:400;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+strong{font-weight:600}
+::selection{background:var(--accent);color:var(--paper)}
+:focus-visible{outline:2px solid var(--focus);outline-offset:4px;border-radius:4px}
+#main:focus{outline:none}
+
+.skip-link{position:fixed;left:16px;top:12px;z-index:100;transform:translateY(-200%);background:var(--ink);color:var(--paper);padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none}
+.skip-link:focus{transform:none}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.wrap{width:100%;max-width:1216px;margin-inline:auto;padding-inline:var(--pad)}
+
+/* Header */
+.site-header{border-bottom:1px solid var(--line)}
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:28px;padding-block:17px}
+.brand{display:inline-flex;align-items:center;gap:12px;min-height:44px;color:var(--ink);text-decoration:none;flex:none}
+.brand img{width:38px;height:38px;border-radius:10px;flex:none}
+.brand span{font-family:var(--serif);font-size:1.72rem;line-height:1;letter-spacing:-.02em;padding-top:3px}
+.nav{display:flex;align-items:center;flex-wrap:wrap;gap:2px 26px}
+.nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;font-size:.94rem;font-weight:500;color:var(--muted);text-decoration:none;padding:0;border-bottom:1px solid transparent}
+.nav a:hover{color:var(--ink)}
+.nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent)}
+
+/* Buttons and links */
+.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:999px;background:var(--ink);color:var(--paper);border:1px solid var(--ink);font-family:var(--sans);font-size:.98rem;font-weight:600;line-height:1.2;text-decoration:none;text-align:center;transition:transform 160ms var(--ease);-webkit-tap-highlight-color:transparent}
+.button:hover{text-decoration:underline;text-underline-offset:4px}
+.button:active{transform:scale(.97)}
+.button--quiet{background:transparent;color:var(--ink);border-color:var(--muted)}
+.button--quiet:hover{border-color:var(--ink)}
+
+/* Editorial hero */
+.hero{padding:clamp(26px,4.4vw,60px) 0 clamp(60px,8vw,108px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);grid-template-areas:"lead visual" "body visual";column-gap:clamp(32px,5vw,72px);row-gap:clamp(20px,2.4vw,30px);align-items:center}
+.hero-lead{grid-area:lead;align-self:end;animation:rise 700ms var(--ease) both}
+.hero-visual{grid-area:visual;align-self:center;justify-self:end;width:100%;max-width:500px;margin:0;animation:rise 900ms var(--ease) 120ms both}
+.hero-visual img{width:100%}
+.hero-body{grid-area:body;align-self:start;animation:rise 700ms var(--ease) 60ms both}
+.hero-intro{display:flex;align-items:center;gap:14px;margin-bottom:clamp(22px,3vw,30px)}
+.hero-intro img{width:60px;height:60px;border-radius:15px;flex:none}
+.status{margin:0;font-size:clamp(.82rem,1vw,.9rem);line-height:1.45;color:var(--muted);font-weight:500;display:flex;align-items:center;gap:10px;text-wrap:balance}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(6.3rem,14vw,11.2rem);line-height:.82;letter-spacing:-.035em;margin:0 0 18px -.035em;color:var(--ink)}
+.hero-tagline{font-family:var(--serif);font-size:clamp(2.1rem,3.8vw,3.25rem);line-height:1.02;letter-spacing:-.018em;margin:0;color:var(--ink);font-weight:400}
+.hero-promise{margin:0 0 28px;max-width:31em;font-size:clamp(1.06rem,1.4vw,1.22rem);line-height:1.62;color:var(--ink)}
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px}
+#inside{scroll-margin-top:24px}
+
+/* Shared sections */
+.section{padding-block:clamp(52px,7vw,92px)}
+.section--ruled{border-top:1px solid var(--line)}
+.kicker{font-size:.82rem;font-weight:600;line-height:1.4;color:var(--accent);margin:0 0 14px}
+.display{font-family:var(--serif);font-weight:400;font-size:clamp(2.35rem,4.3vw,4rem);line-height:1.03;letter-spacing:-.022em;margin:0;color:var(--ink)}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
+.lead-copy p{font-size:clamp(1.16rem,1.6vw,1.36rem);line-height:1.6;margin:0 0 20px}
+.lead-copy p:last-child{margin-bottom:0}
+.body-copy p{margin:0 0 16px;line-height:1.7}
+.body-copy p:last-child{margin-bottom:0}
+
+.section-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:end;margin-bottom:clamp(30px,4vw,46px)}
+.section-head .intro{margin:0;justify-self:end;max-width:27em;color:var(--muted);font-size:1.03rem;line-height:1.65}
+
+.feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(24px,3.4vw,48px);row-gap:clamp(30px,4vw,44px)}
+.feature{border-top:1px solid var(--line);padding-top:22px}
+.feature-icon{width:30px;height:30px;color:var(--accent);margin-bottom:22px}
+.feature h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.55rem,2vw,1.85rem);line-height:1.12;letter-spacing:-.012em;margin:0 0 10px}
+.feature p{margin:0;font-size:.98rem;line-height:1.66}
+.inside-note{display:flex;gap:14px;align-items:flex-start;max-width:58em;margin:clamp(30px,4vw,42px) 0 0;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem;line-height:1.65}
+.inside-note svg{width:20px;height:20px;flex:none;margin-top:3px;color:var(--accent)}
+
+/* Dusk Pine promise band */
+.promise-band{background:var(--pine);color:var(--pine-ink);padding-block:clamp(60px,8vw,102px)}
+.promise-band .kicker{color:var(--pine-accent)}
+.promise-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(26px,5vw,80px);align-items:start}
+.promise-band h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,5.5vw,4.8rem);line-height:.98;letter-spacing:-.025em;margin:0;color:var(--pine-ink)}
+.promise-big{font-family:var(--serif);font-size:clamp(1.9rem,3.1vw,2.8rem);line-height:1.14;letter-spacing:-.012em;margin:0 0 24px;color:var(--pine-ink)}
+.promise-note{margin:0;max-width:35em;font-size:1.04rem;line-height:1.7;color:var(--pine-muted)}
+
+/* Credits */
+.credit{padding:22px 0;border-top:1px solid var(--line)}
+.credit:last-of-type{border-bottom:1px solid var(--line)}
+.credit h3{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.15;letter-spacing:-.01em;margin:0 0 7px}
+.credit p{margin:0;font-size:1rem;line-height:1.68}
+.fineprint{margin:18px 0 0;color:var(--muted);font-size:.88rem;line-height:1.6}
+
+/* Closing */
+.closing{padding-block:clamp(62px,8vw,102px);border-top:1px solid var(--line)}
+.closing-inner{max-width:780px;margin-inline:auto;display:flex;flex-direction:column;align-items:center;text-align:center}
+.closing-inner>img{width:64px;height:64px;border-radius:16px;margin-bottom:24px}
+.closing h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.5rem,5vw,4.35rem);line-height:1.02;letter-spacing:-.022em;margin:0 0 20px;text-wrap:balance}
+.closing p{margin:0 0 28px;max-width:34em;font-size:1.08rem;line-height:1.68}
+.closing .closing-email{margin:16px 0 0;font-size:.92rem;color:var(--muted);overflow-wrap:anywhere}
+.closing .closing-email a{color:var(--muted)}
+
+/* Document pages */
+.page-hero{padding:clamp(42px,6vw,78px) 0 clamp(28px,4vw,42px);animation:rise 620ms var(--ease) both}
+.page-head{max-width:880px}
+.page-head h1{font-family:var(--serif);font-weight:400;font-size:clamp(3.3rem,8vw,6.2rem);line-height:.94;letter-spacing:-.028em;margin:0 0 18px;color:var(--ink)}
+.updated{margin:0 0 22px;font-size:.9rem;font-weight:500;color:var(--muted)}
+.page-deck{margin:0;font-size:clamp(1.1rem,1.7vw,1.3rem);line-height:1.62;max-width:44em;color:var(--ink)}
+.doc-section{padding-bottom:clamp(52px,7vw,84px)}
+.doc-grid{display:grid;grid-template-columns:220px minmax(0,760px);gap:clamp(36px,6vw,88px);align-items:start}
+.toc{position:sticky;top:28px;padding-top:2px}
+.toc-title{font-family:var(--sans);font-size:.82rem;font-weight:600;color:var(--muted);margin:0 0 12px}
+.toc ul{list-style:none;margin:0;padding:0;display:grid;gap:2px;border-left:1px solid var(--line)}
+.toc a{display:block;padding:6px 0 6px 16px;margin-left:-1px;border-left:2px solid transparent;color:var(--muted);text-decoration:none;font-size:.92rem;line-height:1.45}
+.toc a:hover{color:var(--ink);border-left-color:var(--accent)}
+
+.prose{min-width:0}
+.prose section{scroll-margin-top:28px}
+.prose section+section{margin-top:clamp(36px,4.5vw,50px)}
+.prose h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.85rem,2.7vw,2.35rem);line-height:1.1;letter-spacing:-.015em;margin:0 0 14px;color:var(--ink)}
+.prose h3{font-family:var(--sans);font-weight:600;font-size:1.04rem;line-height:1.45;margin:24px 0 8px;color:var(--ink)}
+.prose p{margin:0 0 16px}
+.prose p:last-child{margin-bottom:0}
+.prose ul,.prose ol{margin:0 0 18px;padding-left:1.3em}
+.prose li{margin:0 0 9px;padding-left:3px}
+.prose li::marker{color:var(--accent)}
+.prose li:last-child{margin-bottom:0}
+.prose a{overflow-wrap:anywhere}
+.prose .note{font-size:.94rem;color:var(--muted);line-height:1.65}
+
+.summary{margin:0 0 clamp(34px,4.4vw,46px);padding:24px 28px 24px 30px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 20px 20px 0;scroll-margin-top:28px}
+.summary h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.65rem,2.4vw,1.95rem);line-height:1.1;letter-spacing:-.012em;margin:0 0 12px}
+.summary p{margin:0 0 12px}
+.summary p:last-child{margin-bottom:0}
+.summary ul{margin:0 0 12px;padding-left:1.25em}
+.summary li{margin:0 0 9px;padding-left:3px}
+.summary li:last-child{margin-bottom:0}
+.summary .button{margin-top:6px}
+.summary ul:last-child,.summary p:last-child{margin-bottom:0}
+
+.contact-strip{margin-top:46px;padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.contact-strip p{margin:0;font-size:.9rem;color:var(--muted)}
+.contact-strip nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+.contact-strip nav a{font-size:.9rem;font-weight:500;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
+.contact-strip nav a:hover{border-bottom-color:var(--accent)}
+
+/* Support FAQ */
+.faq-group{scroll-margin-top:28px}
+.faq-group+.faq-group{margin-top:clamp(38px,4.6vw,50px)}
+.faq-list{margin:0;border-bottom:1px solid var(--line)}
+.qa{border-top:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;display:flex;gap:20px;align-items:flex-start;justify-content:space-between;padding:19px 0;font-weight:500;font-size:1.04rem;line-height:1.5;color:var(--ink)}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:hover{color:var(--accent)}
+.qa-icon{position:relative;flex:none;width:18px;height:18px;margin-top:5px}
+.qa-icon::before,.qa-icon::after{content:"";position:absolute;left:2px;right:2px;top:8px;height:2px;border-radius:2px;background:var(--accent);transition:transform 180ms var(--ease)}
+.qa-icon::after{transform:rotate(90deg)}
+.qa[open] .qa-icon::after{transform:rotate(0deg)}
+.qa-body{padding:0 46px 22px 0}
+.qa-body p{margin:0 0 12px}
+.qa-body p:last-child{margin-bottom:0}
+.qa-body ul,.qa-body ol{margin:0 0 12px;padding-left:1.25em}
+.qa-body li{margin:0 0 8px;padding-left:3px}
+.qa-body li:last-child{margin-bottom:0}
+.qa-body a{overflow-wrap:anywhere}
+
+/* Footer */
+.site-footer{border-top:1px solid var(--line);padding:46px 0 30px}
+.footer-grid{display:grid;grid-template-columns:1.3fr .7fr .95fr;gap:36px;align-items:start}
+.footer-note{margin:0;color:var(--muted);font-size:.94rem;max-width:25em;line-height:1.62}
+.footer-heading{font-size:.84rem;font-weight:600;color:var(--ink);margin:0 0 12px}
+.footer-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.footer-list a{font-size:.94rem;color:var(--ink);text-decoration:none}
+.footer-list a:hover{text-decoration:underline}
+.footer-email{font-size:.94rem;overflow-wrap:anywhere}
+.footer-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:34px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.84rem}
+.footer-bottom p{margin:0}
+
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+
+@media (max-width:980px){
+  .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .split,.promise-grid,.section-head{grid-template-columns:minmax(0,1fr)}
+  .section-head{gap:14px;align-items:start}
+  .section-head .intro{justify-self:start}
+  .doc-grid{grid-template-columns:minmax(0,1fr);gap:28px}
+  .toc{position:static;padding:16px 20px 14px;border:1px solid var(--line);border-radius:16px}
+  .toc ul{grid-template-columns:repeat(2,minmax(0,1fr));border-left:0;gap:0 16px}
+  .toc a{padding:5px 0;border-left:0;font-size:.88rem}
+  .toc a:hover{border-left-color:transparent}
+}
+@media (max-width:860px){
+  .hero{padding-top:26px;padding-bottom:58px}
+  .hero-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"lead" "visual" "body";row-gap:0}
+  .hero-visual{justify-self:center;max-width:min(64vw,270px);margin:0 auto 12px}
+  .hero-intro{gap:12px;margin-bottom:18px}
+  .hero-intro img{width:54px;height:54px;border-radius:14px}
+  .hero h1{font-size:clamp(5.8rem,25vw,8rem);margin-bottom:14px}
+  .hero-tagline{font-size:clamp(2rem,8.6vw,2.7rem)}
+  .hero-body{padding-top:4px}
+  .hero-promise{margin-bottom:22px}
+}
+@media (max-width:760px){
+  .header-row{align-items:flex-start;flex-direction:column;gap:4px;padding-block:11px 6px}
+  .brand img{width:34px;height:34px;border-radius:9px}
+  .brand span{font-size:1.58rem}
+  .nav{gap:0 16px;width:100%}
+  .nav a{font-size:.9rem}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:28px}
+  .footer-brand{grid-column:1/-1}
+  .footer-bottom{margin-top:28px}
+}
+@media (max-width:600px){
+  .feature-grid{grid-template-columns:minmax(0,1fr);row-gap:28px}
+  .feature{padding-top:18px}
+  .feature-icon{margin-bottom:16px}
+  .summary{padding:20px 20px 20px 22px;border-radius:0 16px 16px 0}
+  .qa summary{font-size:1rem;padding:17px 0}
+  .qa-body{padding:0 0 20px}
+  .page-head h1{font-size:clamp(3rem,15vw,4.2rem)}
+  .hero-actions{gap:10px}
+  .button{min-height:50px;padding:13px 22px}
+  .hero-actions .button{padding-inline:16px;font-size:.94rem}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html"><img src="assets/img/icon-192.png" width="38" height="38" alt=""><span>Wadq</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">The app</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="terms.html" aria-current="page">Terms</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+
+<section class="page-hero">
+  <div class="wrap page-head">
+    <h1>Terms of Use</h1>
+    <p class="updated">Last updated: <time datetime="2026-12-27">27 December 2026</time></p>
+    <p class="page-deck">Plain terms for using Wadq: what the app is, how it is provided, what you are responsible for, and how third-party services fit in.</p>
+  </div>
+</section>
+<section class="doc-section">
+  <div class="wrap doc-grid">
+    <aside class="toc" aria-labelledby="toc-title">
+      <h2 class="toc-title" id="toc-title">On this page</h2>
+      <ul><li><a href="#acceptance">Acceptance</a></li><li><a href="#personal-use">Free for personal use</a></li><li><a href="#as-is">Provided “as is”</a></li><li><a href="#data-backups">Your data and backups</a></li><li><a href="#sources">Quran text and third-party services</a></li><li><a href="#acceptable-use">Acceptable use</a></li><li><a href="#availability">Availability and changes to the app</a></li><li><a href="#changes">Changes to these terms</a></li><li><a href="#liability">Limitation of liability</a></li><li><a href="#contact">Contact</a></li></ul>
+    </aside>
+    <div class="prose">
+      
+<section class="summary" id="acceptance" aria-labelledby="acceptance-title">
+  <h2 id="acceptance-title">Acceptance</h2>
+  <p>These terms govern your use of Wadq, a free Quran reader app for iPhone, iPad and Android, and the pages published at this website. By downloading, installing or using Wadq, you agree to these terms. If you do not agree, do not use the app.</p>
+  <p>In these terms, “we”, “us” and “our” mean the developer of Wadq.</p>
+</section>
+
+<section id="personal-use" aria-labelledby="personal-use-title">
+  <h2 id="personal-use-title">Free for personal use</h2>
+  <p>Wadq is provided free of charge for personal, non-commercial use. There are no ads, in-app purchases, subscriptions, trials or paid tiers. You may not sell, rent, redistribute or sublicense Wadq or the content bundled in it, or present it as your own product.</p>
+  <p>When Wadq is available through the Apple App Store or Google Play, your download and use are also subject to that store’s terms.</p>
+</section>
+
+<section id="as-is" aria-labelledby="as-is-title">
+  <h2 id="as-is-title">Provided “as is”</h2>
+  <p>To the fullest extent permitted by law, Wadq is provided “as is” and “as available”, without warranties of any kind, whether express or implied, including warranties of merchantability, fitness for a particular purpose, accuracy, completeness and non-infringement. We do not warrant that the app, its Quran text, search results, Khatmah plan, reminders or backups will be uninterrupted, error-free or complete.</p>
+  <p>Reminders are a convenience, not a guaranteed alarm. Do not rely on them for time-critical matters. Nothing in these terms excludes or limits any rights you have under consumer law that cannot lawfully be excluded or limited.</p>
+</section>
+
+<section id="data-backups" aria-labelledby="data-backups-title">
+  <h2 id="data-backups-title">Your data and backups</h2>
+  <p>Wadq stores your bookmarks, labels, notes, colours, collections, reading position, Khatmah plan and settings on your device. You are responsible for keeping your device secure and for making backups.</p>
+  <p>An encrypted backup can be opened only with the passphrase you chose. We do not know, store or send your passphrase and cannot recover or reset it. Keep the backup file and passphrase safe and separate: anyone who has both can read the backup. We never receive backup files.</p>
+</section>
+
+<section id="sources" aria-labelledby="sources-title">
+  <h2 id="sources-title">Quran text and third-party services</h2>
+
+  <h3>Quran text and fonts — KFGQPC</h3>
+  <p>Quran text is from the Madinah Mushaf, Hafs ‘an ‘Āṣim, V30, bundled unmodified. Wadq shows only the Arabic Uthmani text; no translation, tafsir or audio is bundled.</p>
+  <p>King Fahd Glorious Quran Printing Complex (KFGQPC), Al-Madinah Al-Munawwarah, Kingdom of Saudi Arabia — fonts/artifacts © KFGQPC; distributed unmodified under the embedded Electronic End-User License Agreement. See the <a href="https://qurancomplex.gov.sa/" target="_blank" rel="noopener noreferrer">KFGQPC website<span class="sr-only"> (opens in a new tab)</span></a>. The EULA is shown in the app under Sources &amp; credits.</p>
+
+  <h3>Tanzil metadata</h3>
+  <p>Surah names and juz starts from Tanzil Quran metadata by Tanzil Project — <a href="https://tanzil.net/" target="_blank" rel="noopener noreferrer">https://tanzil.net<span class="sr-only"> (opens in a new tab)</span></a> — licensed under <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+
+  <h3>Optional Quran ID sync</h3>
+  <p>Optional Quran ID sign-in and bookmark sync are provided by <a href="https://quran.foundation/" target="_blank" rel="noopener noreferrer">Quran Foundation<span class="sr-only"> (opens in a new tab)</span></a>. Sync covers bookmarks only and runs when you sign in and when you tap Sync now. Your use of that service is governed by Quran Foundation’s <a href="https://quran.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy<span class="sr-only"> (opens in a new tab)</span></a>, <a href="https://quran.com/terms-and-conditions" target="_blank" rel="noopener noreferrer">account terms<span class="sr-only"> (opens in a new tab)</span></a> and <a href="https://api-docs.quran.foundation/legal/developer-terms/" target="_blank" rel="noopener noreferrer">Developer Terms<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+  <p>The App Store and Google Play are operated by Apple and Google respectively, under their own terms.</p>
+  <p>Wadq is an independent app. KFGQPC, Quran Foundation, Quran.com and Tanzil do not operate, sponsor or endorse Wadq. Their names, and those of Apple and Google, are used only to credit sources and identify services, not to suggest any partnership or endorsement.</p>
+</section>
+
+<section id="acceptable-use" aria-labelledby="acceptable-use-title">
+  <h2 id="acceptable-use-title">Acceptable use</h2>
+  <p>You agree not to misuse Wadq. In particular, you will not:</p>
+  <ul>
+    <li>use the app for anything unlawful or to infringe anyone else’s rights;</li>
+    <li>attempt to access another person’s device or Quran ID account, or interfere with the app’s security or access controls;</li>
+    <li>reverse engineer, decompile or disassemble the app, except where applicable law expressly permits it;</li>
+    <li>extract, republish or redistribute the bundled Quran text, fonts, Ayah Card renderer or other content as a separate product; or</li>
+    <li>misrepresent a modified copy of the app as Wadq.</li>
+  </ul>
+  <p>This does not limit uses permitted by the licences that apply to open-source components or fonts.</p>
+</section>
+
+<section id="availability" aria-labelledby="availability-title">
+  <h2 id="availability-title">Availability and changes to the app</h2>
+  <p>We may add, change or remove features, release updates, or stop distributing Wadq at any time. We do not promise that any particular feature, store listing or platform version will remain available. Where a feature depends on a third party — such as Quran ID sync — its continued availability also depends on that provider. Updates may be needed for the app to work correctly or to keep syncing.</p>
+</section>
+
+<section id="changes" aria-labelledby="changes-title">
+  <h2 id="changes-title">Changes to these terms</h2>
+  <p>We may update these terms as Wadq develops. When we do, we publish the new version at this address and update the “Last updated” date above. The new version takes effect when published. If you continue to use Wadq after that date, you accept the updated terms. If you do not agree, stop using the app.</p>
+</section>
+
+<section id="liability" aria-labelledby="liability-title">
+  <h2 id="liability-title">Limitation of liability</h2>
+  <p>To the fullest extent permitted by law, we will not be liable for any indirect, incidental, special, consequential or exemplary damages, or for any loss of data, profits, goodwill or opportunity, arising out of or in connection with your use of, or inability to use, Wadq, even if we have been advised of the possibility.</p>
+  <p>Nothing in these terms limits or excludes liability that cannot lawfully be limited or excluded. If any part of these terms is found unenforceable, the rest remains in effect.</p>
+</section>
+
+<section id="contact" aria-labelledby="contact-title">
+  <h2 id="contact-title">Contact</h2>
+  <p>Questions about these terms? Email <a href="mailto:mhqurashi.apps+support@gmail.com">mhqurashi.apps+support@gmail.com</a>.</p>
+</section>
+
+      <div class="contact-strip">
+        <p>Questions about these terms · <a href="mailto:mhqurashi.apps+support@gmail.com">mhqurashi.apps+support@gmail.com</a></p>
+        <nav aria-label="Wadq pages">
+          <a href="index.html">The app</a>
+          <a href="privacy.html">Privacy policy</a>
+          <a href="terms.html">Terms of use</a>
+          <a href="support.html">Support</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><img src="assets/img/icon-192.png" width="38" height="38" alt=""><span>Wadq</span></a>
+        <p class="footer-note">A free, ad-free, offline-first Quran reader. Coming soon to iPhone, iPad and Android.</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">Pages</h2>
+        <ul class="footer-list">
+          <li><a href="index.html">The app</a></li>
+          <li><a href="privacy.html">Privacy policy</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Contact</h2>
+        <ul class="footer-list">
+          <li><a class="footer-email" href="mailto:mhqurashi.apps+support@gmail.com">mhqurashi.apps+support@gmail.com</a></li>
+          <li><a href="llms.txt">llms.txt</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Wadq</p>
+      <p>Read, quietly.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
